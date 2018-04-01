@@ -4,4 +4,4 @@ La mayor parte de la información contenida en este documento está extraída de
 otros tutoriales de Internet. Se menciona la URL original de dónde se ha extraído
 la información.
 
-Para continuar Pulsa [[aquí|Capítulo 1: Introduccion]]
+Para comenzar pulsa [[aquí|Capítulo 1: Introduccion]]
