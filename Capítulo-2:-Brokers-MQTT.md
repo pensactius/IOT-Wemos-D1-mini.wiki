@@ -1,8 +1,8 @@
 
-### MQTT Brokers
+# MQTT Brokers
 A la hora de elegir un broker podemos elegir entre instalar el nuestro propio en un PC (o Raspberry/Beaglebone) o usar uno online.
 
-### Mosquitto
+## Mosquitto
 [Mosquitto](http://mosquitto.org/) es un broker open source que se puede instalar localmente en un PC/Rpi/BBB. 
 Si no se desea instalar localmente, existe un servidor de test en [test.mosquitto.org](http://test.mosquitto.org/) 
 al que todo el mundo tiene acceso para realizar pruebas de MQTT.
@@ -37,3 +37,8 @@ publish.single("temp/random", "20", hostname="test.mosquitto.org")
 ```
 Si previamente cargamos la página http://test.mosquitto.org/gauge/ veremos cómo el _gauge_ se actualiza cada vez
 que ejecutamos un _publish_ con un valor diferente.
+
+## CloudMQTT 
+Aunque CloudMQTT es una plataforma de pago, ofrece varios [[planes|https://www.cloudmqtt.com/plans.html]], entre ellos el plan _Cute Cat_ que es gratuíto.
+
+Tras crear una cuenta en CloudMQTT (podemos utilizar las credenciales de google), se nos ofrece el siguiente panel:
