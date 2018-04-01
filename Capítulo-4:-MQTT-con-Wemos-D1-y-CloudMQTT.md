@@ -27,7 +27,7 @@ La tercera línea es dónde definimos el servidor, que se corresponde con el nom
 Por último hay que especificar el puerto, pues no estamos usando el 1883 como en _mosquitto_:
 
 ```C++ 
-client.setServer(mqtt_server, 14785); 
+client.setServer(mqtt_server, 13013); 
 ```
 
 Cargamos el código a la placa Wemos D1 y ya sólo queda ver los cambios a realizar en el código Python. El nuevo fichero se puede encontrar en el archivo [[sub_cloudmqtt.py|https://github.com/pensactius/iot_info/blob/master/tutorial/cap03/led_cloudmqtt/pub_cloudmqtt.py]]. La línea para especificar el servidor, usuario, password y el puerto es la siguiente:
@@ -36,7 +36,7 @@ Cargamos el código a la placa Wemos D1 y ya sólo queda ver los cambios a reali
 ...
 publish.single("ledStatus", "0", hostname="m23.cloudmqtt.com", 
         auth={'username':"bowmxsdl", 'password':"DYbXI6WWOwMe"},
-        port=14785)
+        port=13013)
 ...
 ```
 
