@@ -78,18 +78,24 @@ void loop()
  client.loop();
 }
 ```
-Podemos usar el código anterior en python para encender y apagar el LED (fichero [[pub_mosquitto.py|https://github.com/pensactius/iot_info/blob/master/tutorial/cap03/led_mosquitto/pub_mosquitto.py]])
+El fichero [[pub_mosquitto.py|https://github.com/pensactius/iot_info/blob/master/tutorial/cap03/led_mosquitto/pub_mosquitto.py]] enciende y apaga el LED interno de la Wemos D1 10 veces mediante un bucle:
 
 ```python
+#!/bin/python
+
 import paho.mqtt.publish as publish
 import time
-print("Sending 0...")
-publish.single("ledStatus", "0", hostname="test.mosquitto.org")
-time.sleep(1)
-print("Sending 1...")
-publish.single("ledStatus", "1", hostname="test.mosquitto.org")
+
+for i in range(10):
+  print("Sending 0...")
+  publish.single("ledStatus", "0", hostname="test.mosquitto.org")
+
+  time.sleep(1)
+
+  print("Sending 1...")
+  publish.single("ledStatus", "1", hostname="test.mosquitto.org")
+
+  time.sleep(1)
 ```
 
-El siguiente paso lógico sería tener una interfaz gráfica que permita controlar y monitorizar los dispositivos
-conectados, i.e: un botón para encender el LED, un gráfico de temperatura a lo largo del tiempo, etc. Ese es
-el tema de la siguiente sección.
+En el siguiente capítulo veremos qué cambios hacer para utilizar el broker __CloudMQTT__ con la instancia _tutorial_ que creamos en el capítulo anterior.
