@@ -4,4 +4,5 @@ La mayor parte de la información contenida en este documento está extraída de
 otros tutoriales de Internet. Se menciona la URL original de dónde se ha extraído
 la información.
 
-Para comenzar pulsa [[aquí|Capítulo 1: Introduccion]].
+Puedes navegar por los diferentes capítulos de la documentación mediante el menú de la derecha.
+Te sugiero que comiences por el [[Capítulo 1: IntroducciónCapítulo 1: Introduccion]].
