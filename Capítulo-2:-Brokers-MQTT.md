@@ -41,7 +41,7 @@ Si previamente cargamos la página http://test.mosquitto.org/gauge/ veremos cóm
 que ejecutamos un _publish_ con un valor diferente.
 
 ## CloudMQTT 
-Aunque CloudMQTT es una plataforma de pago, ofrece varios [[planes|https://www.cloudmqtt.com/plans.html]], entre ellos el plan _Cute Cat_ que es gratuíto.
+CloudMQTT es otro _broker_ MQTT que ofrece varios [[planes|https://www.cloudmqtt.com/plans.html]], entre ellos el plan _Cute Cat_ que es gratuíto.
 
 Tras crear una cuenta en CloudMQTT (podemos utilizar las credenciales de google), nos aparece ya el panel para crear una nueva instancia:
 
