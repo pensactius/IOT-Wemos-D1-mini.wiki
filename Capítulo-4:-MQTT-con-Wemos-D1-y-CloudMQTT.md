@@ -4,6 +4,12 @@ Recordemos la instancia que habíamos creado:
 
 ![Detalles Conexion](https://github.com/pensactius/iot_info/blob/master/assets/DetalleInstancia.png)
 
+De la imagen anterior los datos que necesitamos son los siguientes:
+
+|Servidor|Puerto|Usuario|Password|
+|--------|-------|--------|------|
+|m23.cloudmqtt.com|13013|bowmxsdl|DYbXI6WWOwMe|
+
 Necesitamos modificar el código Arduino para que se conecte a la instancia que hemos creado en este broker. El código Arduino puede encontrarse en [[led_cloudmqtt.ino|https://github.com/pensactius/iot_info/blob/master/tutorial/cap03/led_cloudmqtt/pub_cloudmqtt.py]]
 
 No voy a poner el código entero porque es prácticamente idéntico al anterior capítulo. Pero si merece la pena destacar cómo se realiza la conexión:
