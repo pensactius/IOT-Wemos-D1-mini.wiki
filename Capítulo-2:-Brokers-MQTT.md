@@ -49,6 +49,9 @@ Cada _instancia_ determina una url de servidor y los parámetros de conexión a 
 ![Datos Nueva Instancia](https://github.com/pensactius/iot_info/blob/master/assets/NuevaInstancia.png)
 
 Tras pulsar _Create New Instance_ nos aparece en la lista de instancias:
+
 ![Lisa de Instancias](https://github.com/pensactius/iot_info/blob/master/assets/Instancias.png)
+
 Si pulsamos ahora en la instancia podemos ver los detalles de conexión. Veremos cómo se usan en el siguiente capítulo.
+
 https://github.com/pensactius/iot_info/blob/master/assets/DetalleInstancia.png
