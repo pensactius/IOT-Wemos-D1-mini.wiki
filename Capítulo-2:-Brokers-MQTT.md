@@ -16,7 +16,7 @@ Installation is simple. First, install “pip” and then run:
 pip install paho-mqtt
 ```
 ### Example MQTT Python Code for Raspberry Pi
-Hay infinidad de maneras de enviar mensajes MQTT al broker y a lo largo de los capítulos veremos diferentes formas de hacerlo. Una opción sencilla es escribiendo código en Python.
+Una vez seleccionado a qué broker enviar los mensajes tenemos infinidad de maneras de enviar estos mensajes MQTT al broker. A lo largo de los capítulos veremos diferentes formas de hacerlo. Una opción sencilla es escribiendo código en Python.
 
 Paho makes communicating with your MQTT server very simple.
 ```python
