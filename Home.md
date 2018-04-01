@@ -5,4 +5,4 @@ otros tutoriales de Internet. Se menciona la URL original de dónde se ha extra�
 la información.
 
 Puedes navegar por los diferentes capítulos de la documentación mediante el menú de la derecha.
-Te sugiero que comiences por el [[Capítulo 1: IntroducciónCapítulo 1: Introduccion]].
+Te sugiero que comiences por el [[Capítulo 1: Introducción|Capítulo 1: Introduccion]].
