@@ -42,3 +42,5 @@ que ejecutamos un _publish_ con un valor diferente.
 Aunque CloudMQTT es una plataforma de pago, ofrece varios [[planes|https://www.cloudmqtt.com/plans.html]], entre ellos el plan _Cute Cat_ que es gratuíto.
 
 Tras crear una cuenta en CloudMQTT (podemos utilizar las credenciales de google), se nos ofrece el siguiente panel:
+
+![Panel new Instance](../../blob/master/assets/Panel_CloudMQTT.png)
