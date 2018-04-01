@@ -78,7 +78,8 @@ void loop()
  client.loop();
 }
 ```
-Podemos usar el código anterior en python para encender y apagar el LED
+Podemos usar el código anterior en python para encender y apagar el LED (fichero [[pub_mosquitto.py|https://github.com/pensactius/iot_info/blob/master/tutorial/cap03/led_mosquitto/pub_mosquitto.py]])
+
 ```python
 import paho.mqtt.publish as publish
 import time
