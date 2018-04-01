@@ -54,4 +54,4 @@ Tras pulsar _Create New Instance_ nos aparece en la lista de instancias:
 
 Si pulsamos ahora en la instancia podemos ver los detalles de conexión. Veremos cómo se usan en el siguiente capítulo.
 
-https://github.com/pensactius/iot_info/blob/master/assets/DetalleInstancia.png
+![Detalles Conexion](https://github.com/pensactius/iot_info/blob/master/assets/DetalleInstancia.png)
