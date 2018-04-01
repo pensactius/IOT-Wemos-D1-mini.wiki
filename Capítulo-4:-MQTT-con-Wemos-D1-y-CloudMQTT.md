@@ -1,4 +1,4 @@
-En este capítulo veremos cómo conectar a una instancia creada en el broker CloudMQTT. 
+En este capítulo veremos cómo conectar a una instancia creada en el broker __CloudMQTT__. 
 
 Recordemos la instancia que habíamos creado:
 
