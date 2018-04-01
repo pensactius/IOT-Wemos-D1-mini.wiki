@@ -5,4 +5,4 @@
 
 2 [[Brokers MQTT|Capítulo 2: Brokers MQTT]] 
 
-3 [[IOT con Wemos D1 mini|Capítulo 3: MQTT con Wemos D1 y Mosquitto]] 
+3 [[MQTT con Wemos D1 y Mosquitto|Capítulo 3: MQTT con Wemos D1 y Mosquitto]] 
