@@ -41,6 +41,14 @@ que ejecutamos un _publish_ con un valor diferente.
 ## CloudMQTT 
 Aunque CloudMQTT es una plataforma de pago, ofrece varios [[planes|https://www.cloudmqtt.com/plans.html]], entre ellos el plan _Cute Cat_ que es gratuíto.
 
-Tras crear una cuenta en CloudMQTT (podemos utilizar las credenciales de google), se nos ofrece el siguiente panel:
+Tras crear una cuenta en CloudMQTT (podemos utilizar las credenciales de google), nos aparece ya el panel para crear una nueva instancia:
 
-![Panel new Instance](../../blob/master/assets/Panel_CloudMQTT.png)
+![Panel new Instance](https://github.com/pensactius/iot_info/blob/master/assets/Panel_CloudMQTT.png)
+
+Cada _instancia_ determina una url de servidor y los parámetros de conexión a éste, como usuario, password, etc. Veamos un ejemplo, creamos una instancia nueva con los siguientes datos:
+![Datos Nueva Instancia](https://github.com/pensactius/iot_info/blob/master/assets/NuevaInstancia.png)
+
+Tras pulsar _Create New Instance_ nos aparece en la lista de instancias:
+![Lisa de Instancias](https://github.com/pensactius/iot_info/blob/master/assets/Instancias.png)
+Si pulsamos ahora en la instancia podemos ver los detalles de conexión. Veremos cómo se usan en el siguiente capítulo.
+https://github.com/pensactius/iot_info/blob/master/assets/DetalleInstancia.png
