@@ -1,0 +1,31 @@
+En este capítulo veremos cómo conectar a una instancia creada en el broker CloudMQTT. 
+
+Recordemos la instancia que habíamos creado:
+
+![Detalles Conexion](https://github.com/pensactius/iot_info/blob/master/assets/DetalleInstancia.png)
+
+Necesitamos modificar el código Arduino para que se conecte a la instancia que hemos creado en este broker. El código Arduino puede encontrarse en [[led_cloudmqtt.ino|https://github.com/pensactius/iot_info/blob/master/tutorial/cap03/led_cloudmqtt/pub_cloudmqtt.py]]
+
+No voy a poner el código entero porque es prácticamente idéntico al anterior capítulo. Pero si merece la pena destacar cómo se realiza la conexión:
+
+```C++ {.line-numbers}
+// Connect to the WiFi
+const char* ssid = "WiFi_SSID";         // Poner aquí el nombre de la WiFi
+const char* password = "WiFi_Password"; // Poner aquí el password de la WiFi
+const char* mqtt_server = "m23.cloudmqtt.com"; // Servidor de la instancia CloudMQTT
+```
+
+La tercera línea es dónde definimos el servidor, que se corresponde con el nombre del servidor de la instancia. En este caso, además, debemos proporcionar un usuario y password:
+
+```C++ {.line-numbers}
+...
+ // Attempt to connect,               <<Usuario>> << Password >>
+ if (client.connect("ESP8266 Client", "bowmxsdl", "DYbXI6WWOwMe")) {
+  Serial.println("connected");
+...
+```
+Por último hay que especificar el puerto, pues no estamos usando el 1883 como en _mosquitto_:
+
+```C++ client.setServer(mqtt_server, 14785); ```
+
+Cargamos el código a la placa Wemos D1 y ya sólo queda ver los cambios a realizar en el código Python. El nuevo fichero se puede encontrar en el archivo [[sub_cloudmqtt.py|https://github.com/pensactius/iot_info/blob/master/tutorial/cap03/led_cloudmqtt/pub_cloudmqtt.py]]. 
