@@ -44,6 +44,12 @@ publish.single("ledStatus", "0", hostname="m23.cloudmqtt.com",
         auth={'username':"bowmxsdl", 'password':"DYbXI6WWOwMe"},
         port=13013)
 ...
+...
+  print("Sending 1...")
+  publish.single("ledStatus", "1", hostname="m23.cloudmqtt.com",
+        auth={'username':"bowmxsdl", 'password':"DYbXI6WWOwMe"},
+        port=13013)
+...
 ```
 
 Se puede ver que para indicar el usuario y el password se especifica el parámetro _auth_ en forma de diccionario:
