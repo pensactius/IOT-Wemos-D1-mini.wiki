@@ -2,5 +2,7 @@
 
 ## Capítulos
 1 [[Introduccion|Capítulo 1: Introduccion]] 
+
 2 [[Brokers MQTT|Capítulo 2: Brokers MQTT]] 
+
 3 [[IOT con Wemos D1 mini|Capítulo 3: IOT con Wemos D1 mini]] 
