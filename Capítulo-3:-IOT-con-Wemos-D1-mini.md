@@ -3,13 +3,15 @@
 
 ### Install MQTT for Arduino IDE
 Installing PubSubClient for the Arduino IDE is easy. Either install manually from GitHub or use the Arduino Package Installer. Simple!
+
 ![PubsubInstall](https://github.com/pensactius/iot_info/blob/master/assets/PubSubLibrary_Install.PNG)
 
 ### Code Example for Arduino MQTT
 __Atención__: El siguiente código no pertenece a PensActius, es una copia exacta de https://www.baldengineer.com/mqtt-tutorial.html. Únicamente se ha modificado para que encienda el _LED_BUILTIN_ que es el LED azul de la Wemos D1.
 
-El siguiente código conecta al servidor _test.mosquitto.org_. A continuación se subscribe al topic _ledStatus_. Cuando la Wemos D1 receibe un mensaje, reacciona y enciende o apaga el _LED_BUILTIN_.
+El siguiente código conecta al servidor _test.mosquitto.org_. A continuación se subscribe al topic _ledStatus_. Cuando la Wemos D1 receibe un mensaje procedente del topic _ledStatus_, reacciona y enciende o apaga el _LED_BUILTIN_.
 
+Este código lo puedes encontrar en el fichero [[led_mosquitto.ino|https://github.com/pensactius/iot_info/tree/master/tutorial/cap03/led_mosquitto/led_mosquitto.ino]]
 ```C++
 #include <ESP8266WiFi.h>
 #include <PubSubClient.h>
