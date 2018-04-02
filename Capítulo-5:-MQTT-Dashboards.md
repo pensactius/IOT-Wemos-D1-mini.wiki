@@ -41,9 +41,11 @@ Serial.print("Attempting MQTT connection...");
 ![](https://github.com/pensactius/iot_info/blob/master/assets/Screenshot_2018-04-02-14-01-35.png)
 
 * A continuación podemos cambiar también los iconos y el color del botón para los dos estados. Por defecto el botón es un _checkmark_ o casilla de verificación. Si pulsamos sobre esta podemos cambiar el icono. Nosotros hemos optado por un icono en forma de bombilla iluminada. Podemos hacer lo mismo para el caso apagado como se muestra en la figura:
-[[Imagen|]]
+
+![](https://github.com/pensactius/iot_info/blob/master/assets/Screenshot_2018-04-02-14-50-48.png)
+
 * Para cambiar el color es el mismo procedimiento: pulsando el los cuadrados de color se puede seleccionar el color para cada uno de los estados. Hemos optado por usar un amarillo claro para el estado encendido y un gris oscuro para el estado apagado.
-[[Imagen|]]
+
 * Con estos cambios podemos guardar los cambios (el icono del disco arriba a la derecha)
 
 Si lo hemos hecho todo bien tendremos una bonita interfaz de una bombilla que al pulsarla encenderá y apagará el LED de la Wemos D1. Lo más impresionante, y la razón de ser del IOT, es que podemos controlar el LED con el móvil desde cualquier lugar del planeta (siempre y cuando haya conexión a Internet, claro).
