@@ -2,7 +2,7 @@
 Hasta ahora hemos usado programación en Python para interactuar con los dispositivos mediante mensajes MQTT. Pero lo ideal es poder usar una interfaz gráfica on-line o, mejor aún, desde el móvil. Es lo que comúnmente se conoce como _MQTT Dashboards_.
 
 ## MQTT Dash
-El primer _MQTT Dashboard_ que veremos es [[MQTT Dash|https://play.google.com/store/apps/details?id=net.routix.mqttdash]]. (parece que únicamente hay versión para Android). Crearemos un botón para encender y apagar el LED de la Wemos D1 desde el móvil utilizando el servidor de test de _Mosquitto_ [[test.mosquitto.org|test.mosquitto.org]]. 
+El primer _MQTT Dashboard_ que veremos es [[MQTT Dash|https://play.google.com/store/apps/details?id=net.routix.mqttdash]]. (parece que únicamente hay versión para Android). Crearemos un botón para encender y apagar el LED de la Wemos D1 desde el móvil utilizando el servidor de test de _Mosquitto_ [[test.mosquitto.org|http://test.mosquitto.org]]. 
 
 * El primer paso, evidentemente, es instalar la aplicación __MQTT Dash__ en nuestro móvil Android desde Google Play.
 * Cargamos el programa [[led_mosquitto.ino|https://github.com/pensactius/iot_info/blob/master/tutorial/cap03/led_mosquitto/led_mosquitto.ino]] a la placa Wemos D1.
