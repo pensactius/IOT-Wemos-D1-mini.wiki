@@ -18,6 +18,7 @@ El primer _MQTT Dashboard_ que veremos es [[MQTT Dash|https://play.google.com/st
 [[Imagen|]]
 * Pulsamos en el boton del disco (arriba a la derecha) para guardar los datos del broker
 * Pulsamos en el nombre del servidor que acabamos de configurar para abrir el panel de controles que ahora está vacío.
+![](https://github.com/pensactius/iot_info/blob/master/assets/Screenshot_2018-04-02-14-00-44.png)
 * Pulsamos (+) para añadir un _widget_, en este caso será del tipo _Switch/button_. Este tipo de elemento es ideal para botones e interruptores que alternan entre estado _apagado_ y _encendido_
 [[Imagen|]]
 * En _Name_ introducimos un nombre que nos sirva para identificar el iterruptor, por ejemplo __LED__ ya que su función será encender y apagar el LED de la Wemos D1.
