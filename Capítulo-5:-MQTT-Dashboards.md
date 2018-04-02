@@ -40,7 +40,7 @@ Serial.print("Attempting MQTT connection...");
 
 ![](https://github.com/pensactius/iot_info/blob/master/assets/Screenshot_2018-04-02-14-01-35.png)
 
-* A continuación podemos cambiar también los iconos y el color del botón para los dos estados. Por defecto el botón es un _checkmark_ o casilla de verificación. Si pulsamos sobre esta podemos cambiar el icono. Nosotros hemos optado por un icono en forma de bombilla iluminada. Podemos hacer lo mismo para el caso apagado como se muestra en la figura:
+* A continuación podemos cambiar también los iconos y el color del botón para los dos estados. Por defecto el botón es un _checkmark_ o casilla de verificación. Si pulsamos sobre esta podemos cambiar el icono. Nosotros hemos optado por un icono en forma de bombilla iluminada. Un _bug_ que he encontrado en el programa es que al cambiar el icono de uno de los estados, la selección del icono del otro estado no se mantiene. La única forma de resolver esto ha sido escogiendo el icono de uno de los estados, guardar los cambios, abrir otra vez el _widget_ para editarlo y cambiar el icono del otro estado. Usando estos pasos he podido cambiar los iconos de los dos estados:
 
 ![](https://github.com/pensactius/iot_info/blob/master/assets/Screenshot_2018-04-02-14-50-48.png)
 
