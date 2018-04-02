@@ -11,16 +11,17 @@ El primer _MQTT Dashboard_ que veremos es [[MQTT Dash|https://play.google.com/st
 * Pulsamos (+) para añadir una nueva conexión al broker de _Mosquitto_
 * Como usamos el servidor _test.mosquitto.org_ únicamente es necesario poner el nombre (name) con el que identificaremos este servidor y la dirección (address). El puerto por defecto es el 1883 que ya es correcto.
 
-|Name| Address|
-|----|--------|
-|Mosquitto|test.mosquitto.org|
+![](https://github.com/pensactius/iot_info/blob/master/assets/Screenshot_2018-04-02-14-06-19.png)
 
-[[Imagen|]]
 * Pulsamos en el boton del disco (arriba a la derecha) para guardar los datos del broker
 * Pulsamos en el nombre del servidor que acabamos de configurar para abrir el panel de controles que ahora está vacío.
+
 ![](https://github.com/pensactius/iot_info/blob/master/assets/Screenshot_2018-04-02-14-00-44.png)
+
 * Pulsamos (+) para añadir un _widget_, en este caso será del tipo _Switch/button_. Este tipo de elemento es ideal para botones e interruptores que alternan entre estado _apagado_ y _encendido_
-[[Imagen|]]
+
+![](https://github.com/pensactius/iot_info/blob/master/assets/Screenshot_2018-04-02-14-01-00.png)
+
 * En _Name_ introducimos un nombre que nos sirva para identificar el iterruptor, por ejemplo __LED__ ya que su función será encender y apagar el LED de la Wemos D1.
 * En _Topic (sub)_ introducimos _ledStatus_. ¿Por qué _ledStatus_? Porque precisamente este es el topic al que la Wemos D1 se ha _subscrito_ para encender y apagar el LED. Recordemos cómo se hacía esto en el código Arduino:
 ```C++
@@ -33,8 +34,12 @@ Serial.print("Attempting MQTT connection...");
   client.subscribe("ledStatus");
 ...
 ```
+![](https://github.com/pensactius/iot_info/blob/master/assets/Screenshot_2018-04-02-14-01-29.png)
+
 * Más abajo podemos definir qué valores enviamos como mensaje en el estado encendido (On) y apagado (Off). Por defecto está a 1 y 0 respectivamente que es precisamente lo que el programa Arduino espera recibir.
-[[Imagen|]]
+
+![](https://github.com/pensactius/iot_info/blob/master/assets/Screenshot_2018-04-02-14-01-35.png)
+
 * A continuación podemos cambiar también los iconos y el color del botón para los dos estados. Por defecto el botón es un _checkmark_ o casilla de verificación. Si pulsamos sobre esta podemos cambiar el icono. Nosotros hemos optado por un icono en forma de bombilla iluminada. Podemos hacer lo mismo para el caso apagado como se muestra en la figura:
 [[Imagen|]]
 * Para cambiar el color es el mismo procedimiento: pulsando el los cuadrados de color se puede seleccionar el color para cada uno de los estados. Hemos optado por usar un amarillo claro para el estado encendido y un gris oscuro para el estado apagado.
