@@ -4,7 +4,7 @@
 1. [[TO-DO]]
 
 ## IOT Avanzado
-1. [[¿Cómo funciona IOT?|Capítulo 1: ¿Cómo funciona IOT?]] 
+1. [[¿Cómo funciona IOT?|Capítulo 1: Introduccion]] 
 
 1. [[Brokers MQTT|Capítulo 2: Brokers MQTT]] 
 
