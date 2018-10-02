@@ -56,9 +56,11 @@ Cada proyecto creado con Blynk está vinculado a un "token" único que identific
 * En el ejemplo, encuentra la siguiente línea:
 ```cpp
 char auth[] = "YourAuthToken";
+```
     Pega el token que te han enviado por mail, debería quedar así:
-```cpp
-char auth[] = "53e4da8793764b6197fc44a673ce4e21";
 
+```cpp
+    char auth[] = "53e4da8793764b6197fc44a673ce4e21";
+```
 1. Copia el código generado a un proyecto nuevo de Arduino pulsando el botón _Copy Example_
 1. 
