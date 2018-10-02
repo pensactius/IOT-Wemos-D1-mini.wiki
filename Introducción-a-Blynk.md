@@ -53,14 +53,18 @@ Cada proyecto creado con Blynk está vinculado a un "token" único que identific
     `GettingStarted/BlynkBlink`
 
 1. Pega el Auth Token
-* En el ejemplo, encuentra la siguiente línea:
-```cpp
-char auth[] = "YourAuthToken";
-```
+    * En el ejemplo, encuentra la siguiente línea:
+    ```cpp
+    char auth[] = "YourAuthToken";
+    ```
+
     Pega el token que te han enviado por mail, debería quedar así:
 
-```cpp
+
+    ```cpp
     char auth[] = "53e4da8793764b6197fc44a673ce4e21";
-```
+    ```
 1. Copia el código generado a un proyecto nuevo de Arduino pulsando el botón _Copy Example_
-1. 
+1. Sube el código a la placa Wemos.
+
+Ya hemos terminado la parte de programación de la Wemos. En el próximo capítulo veremos cómo crear la interfaz gráfica que controlará el encendido/apagado del LED desde el móvil.
