@@ -1,7 +1,7 @@
 [[Inicio|Home]]
 
 ## IOT Fácil con Blynk
-1. [[TO-DO]]
+1. [[Introducción a Blynk|Introducción a Blynk]]
 
 ## IOT Avanzado
 1. [[¿Cómo funciona IOT?|Capítulo 1: Introduccion]] 
