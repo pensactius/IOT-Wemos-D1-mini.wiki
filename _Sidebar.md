@@ -2,8 +2,9 @@
 
 ## IOT Fácil con Blynk
 1. [[TO-DO]]
+
 ## IOT Avanzado
-1. [[Introduccion|Capítulo 1: ¿Cómo funciona IOT?]] 
+1. [[¿Cómo funciona IOT?|Capítulo 1: ¿Cómo funciona IOT?]] 
 
 1. [[Brokers MQTT|Capítulo 2: Brokers MQTT]] 
 
