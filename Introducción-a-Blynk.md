@@ -26,27 +26,28 @@ Vamos a ver a continuación como controlar el encendido/apagado de un LED desde 
 
 ## Crea tu primer código Blynk
  
-Blynk soporta un gran número de placas y tipos de conexiones. Para facilitarnos la tarea de crear código existe un Asistente de Código Blynk **Blynk Examples Sketch Builder**
+Blynk soporta un gran número de placas y tipos de conexiones. Para facilitarnos la tarea de crear código existe un asistente de código: **Blynk Examples Sketch Builder**
 
 1. Abre el Asistente (pulsa [aquí](http://examples.blynk.cc/))
 
     * Escoge la placa (en este caso la Wemos D1)
     * Escoge tu conexión (WiFi, en este caso)
-    * Para este ejemplo sencillo elegiremos la plantilla más básica. A la izquierda, en **Examples** escoge `GettingStarted/BlynkBlink`
+    * Para este ejemplo sencillo elegiremos la plantilla más básica. A la izquierda, en **Examples** escoge `GettingStarted/Blynk Blink`
 
 1. Pega el Auth Token
-    * En el ejemplo, encuentra la siguiente línea:
-    ```cpp
-    char auth[] = "YourAuthToken";
-    ```
+    * En el código de la plantilla hay un apartado con la siguiente línea:
+   ```cpp
+   char auth[] = "YourAuthToken";
+   ```
+Puedes pegar el _token_ ahora -recuerda que lo recibes via mail- y así ya lo tendrás en el código generado. Pégalo en la sección de la izquierda,  donde pone **Auth Token (optional)**
+ 
+   En el código generado debería quedar así:
 
-    Pega el token que te han enviado por mail, debería quedar así:
-
-
-    ```cpp
+```cpp
     char auth[] = "53e4da8793764b6197fc44a673ce4e21";
-    ```
-1. Copia el código generado a un proyecto nuevo de Arduino pulsando el botón _Copy Example_
+```
+    
+1. Copia el código generado a un proyecto nuevo de Arduino pulsando el botón **Copy Example**
 1. Sube el código a la placa Wemos.
 
 Ya hemos terminado la parte de programación de la Wemos. En el próximo capítulo veremos cómo crear la interfaz gráfica que controlará el encendido/apagado del LED desde el móvil.
