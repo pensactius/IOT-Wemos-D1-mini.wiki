@@ -8,9 +8,7 @@ Según la propia página de Blynk:
 
 > _It's really simple to set everything up and you'll start tinkering in less than 5 mins."_
 
-Blynk nos permite de forma fácil conectar dispositivos Arduino, Raspberry Pi y otras placas a través de Internet de forma fácil. También permite crear las interfaces gráficas para controlar y monitorizar dichas placas de forma fácil.
-
-Vamos a ver a continuación como controlar el encendido/apagado de un LED desde el móvil usando Blynk.
+Blynk nos permite de forma fácil conectar dispositivos Arduino, Raspberry Pi y otras placas a través de Internet de forma fácil. También permite crear las interfaces gráficas para controlar y monitorizar dichas placas de forma fácil. Deberemos instalar una serie de aplicaciones y librerías antes de empezar:
 
 1. Descargamos la aplicación "Blynk" para android o IOS.
 1. Obtener el "Auth token": 
@@ -25,6 +23,8 @@ Vamos a ver a continuación como controlar el encendido/apagado de un LED desde 
 ![Librería Blynk](https://github.com/pensactius/IOT-Wemos-D1-mini/blob/master/assets/BlynkLibrary.png)
 
 ## Crea tu primer código Blynk
+
+Vamos a ver a continuación como controlar el encendido/apagado de un LED desde el móvil usando Blynk.
  
 Blynk soporta un gran número de placas y tipos de conexiones. Para facilitarnos la tarea de crear código existe un asistente de código: **Blynk Examples Sketch Builder**
 
@@ -41,7 +41,7 @@ Blynk soporta un gran número de placas y tipos de conexiones. Para facilitarnos
    ```
 Puedes pegar el _token_ ahora -recuerda que lo recibes via mail- y así ya lo tendrás en el código generado. Pégalo en la sección de la izquierda,  donde pone **Auth Token (optional)**
  
-   En el código generado debería quedar así:
+   En el código generado debería quedar algo así:
 
 ```cpp
     char auth[] = "53e4da8793764b6197fc44a673ce4e21";
