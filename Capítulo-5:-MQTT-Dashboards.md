@@ -25,14 +25,7 @@ El primer _MQTT Dashboard_ que veremos es [[MQTT Dash|https://play.google.com/st
 * En _Name_ introducimos un nombre que nos sirva para identificar el iterruptor, por ejemplo __LED__ ya que su función será encender y apagar el LED de la Wemos D1.
 * En _Topic (sub)_ introducimos _ledStatus_. ¿Por qué _ledStatus_? Porque precisamente este es el topic al que la Wemos D1 se ha _subscrito_ para encender y apagar el LED. Recordemos cómo se hacía esto en el código Arduino:
 ```C++
-...
-Serial.print("Attempting MQTT connection...");
- // Attempt to connect
- if (client.connect("ESP8266 Client")) {
-  Serial.println("connected");
-  // ... and subscribe to topic
   client.subscribe("ledStatus");
-...
 ```
 ![](https://github.com/pensactius/iot_info/blob/master/assets/Screenshot_2018-04-02-14-01-29.png)
 
